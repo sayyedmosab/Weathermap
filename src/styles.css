@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom colours to approximate the josoor heatmap theme */
+.light .bg-card {
+  @apply bg-white;
+}
+
+.dark .bg-card {
+  @apply bg-gray-800;
+}
+
+.light .text-primary {
+  @apply text-gray-900;
+}
+
+.dark .text-primary {
+  @apply text-gray-100;
+}
+
+.light .bg-background {
+  @apply bg-gray-50;
+}
+
+.dark .bg-background {
+  @apply bg-gray-900;
+}
+
+.light .border-border {
+  @apply border-gray-300;
+}
+
+.dark .border-border {
+  @apply border-gray-700;
+}
+
+/* Utility classes for skeleton loading states */
+.skeleton {
+  @apply animate-pulse bg-gray-200 dark:bg-gray-700 rounded;
+}

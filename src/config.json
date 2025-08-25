@@ -1,0 +1,11 @@
+{
+  "overlays": [
+    { "id": "staffNeeds", "label": "Staff Needs", "unit": "%" },
+    { "id": "itTools", "label": "IT Tools", "unit": "%" },
+    { "id": "processDocumentation", "label": "Process Docs", "unit": "%" },
+    { "id": "teamHealth", "label": "Team Health", "unit": "%" },
+    { "id": "resistanceLevel", "label": "Resistance Level", "unit": "%" },
+    { "id": "budgetAllocated", "label": "Budget", "unit": "USD" },
+    { "id": "highRisks", "label": "High Risks", "unit": "count" }
+  ]
+}
